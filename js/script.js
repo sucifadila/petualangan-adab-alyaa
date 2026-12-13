@@ -444,6 +444,7 @@ function showSceneIntroduction() {
   const episode = episodes[activeEpisode];
   const video = episode.video[activeVideoIndex];
 
+  sceneVideo.pause();
 
   showOnly(sceneIntro);
 
@@ -583,16 +584,22 @@ async function playCurrentVideo() {
   moralPanel.hidden = true;
   hideVideoNarration();
 
+  console.log('Alamat video:', sceneVideo.currentSrc);
+  console.log('Status sebelum play:', sceneVideo.paused);
+
+  sceneVideo.addEventListener('playing', () => {
+    console.log('VIDEO BERHASIL MULAI');
+  }, { once: true });
+
+  sceneVideo.addEventListener('error', () => {
+    console.log('VIDEO ERROR:', sceneVideo.error);
+  }, { once: true });
+
   try {
     await sceneVideo.play();
   } catch (error) {
-    console.error('PENYEBAB VIDEO GAGAL:', error);
-    alert(
-      'Video gagal diputar: ' +
-      error.name +
-      ' - ' +
-      error.message
-    );
+    console.error('PLAY ERROR:', error.name, error.message);
+    console.log('Status setelah gagal:', sceneVideo.paused);
   }
 }
 
