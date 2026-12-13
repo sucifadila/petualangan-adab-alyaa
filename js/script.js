@@ -444,7 +444,6 @@ function showSceneIntroduction() {
   const episode = episodes[activeEpisode];
   const video = episode.video[activeVideoIndex];
 
-  sceneVideo.pause();
 
   showOnly(sceneIntro);
 
