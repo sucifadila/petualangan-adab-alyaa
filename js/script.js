@@ -45,6 +45,7 @@ const durationLabel = $('durationLabel');
 const fullscreenButton = $('fullscreenButton');
 const fullscreenExitButton = $('fullscreenExitButton');
 
+
 // =========================================
 // DATA 8 MATERI
 // =========================================
@@ -123,7 +124,7 @@ const episodes = {
     topic: 'Adab Berbicara dengan Sopan',
     videoLabel: 'ADAB 6 — BERBICARA DENGAN SOPAN',
     video: [{
-      src: 'assets/video/adab-berbicara.mp4',
+      src: 'assets/video/Adab Berbicara dengan Sesama.mp4',
       label: 'Berbicara dengan Sopan',
       description: 'Perhatikan cara Alya berbicara kepada orang lain.',
       moralTitle: 'Gunakan Kata yang Baik',
@@ -135,7 +136,7 @@ const episodes = {
     topic: 'Adab Bertamu dengan Sopan',
     videoLabel: 'ADAB 7 — BERTAMU DENGAN SOPAN',
     video: [{
-      src: 'assets/video/adab-bertamu.mp4',
+      src: 'assets/video/Adab Bertamu.mp4',
       label: 'Bertamu dengan Sopan',
       description: 'Perhatikan sikap Alya ketika berkunjung ke rumah orang lain.',
       moralTitle: 'Jadilah Tamu yang Baik',
@@ -147,7 +148,7 @@ const episodes = {
     topic: 'Adab Berpamitan Sebelum Bepergian',
     videoLabel: 'ADAB 8 — BERPAMITAN SEBELUM BEPERGIAN',
     video: [{
-      src: 'assets/video/adab-bepergian.mp4',
+      src: 'assets/video/Adab Bepergian.mp4',
       label: 'Berpamitan Sebelum Bepergian',
       description: 'Perhatikan sikap Alya sebelum pergi dari rumah.',
       moralTitle: 'Jangan Lupa Berpamitan',
