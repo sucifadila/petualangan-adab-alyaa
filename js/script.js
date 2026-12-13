@@ -582,14 +582,18 @@ async function playCurrentVideo() {
 
   showOnly(storySection);
   moralPanel.hidden = true;
-
   hideVideoNarration();
 
   try {
     await sceneVideo.play();
   } catch (error) {
-    alert('Video belum dapat diputar. Periksa nama dan lokasi file video.');
-    console.error(error);
+    console.error('PENYEBAB VIDEO GAGAL:', error);
+    alert(
+      'Video gagal diputar: ' +
+      error.name +
+      ' - ' +
+      error.message
+    );
   }
 }
 
