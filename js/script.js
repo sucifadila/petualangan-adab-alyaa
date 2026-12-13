@@ -548,7 +548,9 @@ function loadCurrentVideo() {
   const video = episode.video[activeVideoIndex];
 
   sceneVideo.pause();
-  sceneVideo.src = video.src;
+  sceneVideo.pause();
+sceneVideo.removeAttribute('src');
+sceneVideo.src = new URL(video.src, document.baseURI).href;
   sceneVideo.load();
 
   sceneLabel.textContent = episode.videoLabel;
